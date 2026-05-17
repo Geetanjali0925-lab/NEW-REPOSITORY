@@ -1,3 +1,1 @@
-This is a GITPRACTICE file.
-Edit here.
-Eneter your code here.
+This is a file.
